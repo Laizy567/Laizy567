@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there
 
-<!--
-**Laizy567/Laizy567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior IT support / network technician based in Bielsko-Biała, Poland. Looking for a remote
+IT support, service desk or NOC role.
 
-Here are some ideas to get you started:
+**Skills**
+- Networking: TCP/IP, subnetting, VLAN, routing, ARP, DNS (Cisco labs at university)
+- Windows troubleshooting, Linux basics (systemd, bash)
+- Tools: nmap, Git
+- Languages: Ukrainian, Russian (native), English (B1+), Polish (basic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [NetMeter](https://github.com/Laizy567/NetMeter) - Windows network monitor: per-app and per-site traffic (ETW),
+  LAN device discovery (ARP, mDNS, SSDP/UPnP, NetBIOS), Wi-Fi analyzer, nmap port and OS scan. C# / .NET 8.
+- Home lab (in progress) - Linux server with bash scripts for service, disk and HTTP health checks.
