@@ -1,4 +1,4 @@
-# Hi there
+# Hi, I'm Ivan
 
 Junior IT support / network technician based in Bielsko-Biała, Poland. Looking for a remote
 IT support, service desk or NOC role.
